@@ -1,0 +1,9 @@
+# Ignore local script caches
+assets/cache/
+
+# Ignore state data file
+data/card-deck-state.json
+
+# OS specific files
+.DS_Store
+Thumbs.db
